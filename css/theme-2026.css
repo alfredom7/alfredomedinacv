@@ -1,0 +1,99 @@
+/* =================================================================
+   Tema 2026 — mismos colores y estilo que el CV en PDF
+   Navy #0f1b2d · acento #0284c7 (sobre claro) / #38bdf8 (sobre oscuro)
+   ================================================================= */
+:root {
+	--navy: #0f1b2d;
+	--navy-2: #16263d;
+	--accent: #0284c7;
+	--accent-light: #38bdf8;
+	--ink: #1e293b;
+	--muted: #64748b;
+	--line: #e2e8f0;
+}
+
+body { color: var(--muted); }
+h1, h2, h3, h4, h5, h6, .text-dark { color: var(--ink) !important; letter-spacing: -.01em; }
+.color-white h1, .color-white h2, .color-white h3, .color-white h4, .color-white h5, .color-white h6,
+.hero h1, header .site-title { color: #fff !important; }
+
+/* Sidebar */
+header.left { background: var(--navy); }
+header .site-title.dot:after,
+.mobile-header .site-title.dot:after,
+.hero .cta h1 .dot:after { background-color: var(--accent-light); }
+header .site-slogan { color: var(--accent-light); letter-spacing: .1em; font-weight: 600; }
+header .vertical-menu li a { color: #cbd5e1; }
+header .vertical-menu li a.active, header .vertical-menu li a:hover { color: #fff; }
+header .vertical-menu li a.active:before { background: var(--accent-light); }
+header .vertical-menu li a i { color: var(--accent-light); }
+header .copyright { color: #64748b; }
+header .header-inner > a img { border: 3px solid var(--accent-light); }
+.mobile-header { background: var(--navy); }
+
+/* Hero */
+.hero .overlay { background: var(--navy); opacity: .86; }
+.hero .cta p { color: #e2e8f0; }
+.hero .eyebrow { display: inline-block; color: var(--accent-light); font-weight: 600; letter-spacing: .14em; text-transform: uppercase; font-size: 13px; margin-bottom: 10px; }
+
+/* Títulos de sección: misma línea que el CV */
+.section-title { text-transform: uppercase; letter-spacing: .14em; font-size: 20px; color: var(--navy) !important; display: flex; align-items: center; gap: 14px; }
+.section-title:after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.section-title:before { background: var(--accent) !important; }
+
+/* Botones */
+.btn-default { background: var(--accent); }
+.btn-default:hover, .btn-alt { background: var(--navy); }
+.btn-alt:hover { background: var(--accent); }
+
+/* Habilidades */
+.progress { background: #e2e8f0; }
+.progress-bar { background: linear-gradient(90deg, var(--accent), var(--accent-light)) !important; }
+.stack-group { margin-bottom: 18px; }
+.stack-group h5 { color: var(--accent) !important; font-size: 12px; text-transform: uppercase; letter-spacing: .1em; font-weight: 700; margin-bottom: 8px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { background: var(--navy); color: #e2e8f0; border: 1px solid rgba(56, 189, 248, .35); border-radius: 4px; padding: 3px 10px; font-size: 13px; }
+
+/* Datos (KPIs) sobre fondo oscuro */
+#facts .overlay { background: var(--navy); opacity: .92; }
+#facts h2.count { color: #fff !important; font-size: 40px; margin: 0; }
+#facts .fact-item span { color: #cbd5e1; }
+#facts .icon-circle { color: var(--accent-light); border-color: var(--accent-light); }
+
+/* Servicios */
+.service-item .icon-simple { color: var(--accent); }
+
+/* Timeline */
+.timeline .entry .title span { color: var(--accent); font-weight: 700; }
+.timeline .entry .body h4 { color: var(--navy) !important; }
+.timeline .entry .body .role { display: block; color: var(--accent); font-weight: 600; margin: -4px 0 8px; }
+.timeline .entry .body ul { padding-left: 18px; margin-bottom: 6px; }
+.timeline .entry .body li { margin-bottom: 4px; }
+.timeline .entry .body li::marker { color: var(--accent); }
+.timeline .entry .body .stack { font-size: 13px; color: var(--muted); }
+.timeline .entry .body .stack b { color: #475569; }
+.timeline-line::before, .timeline-line::after { background: var(--accent-light); }
+
+/* Portafolio */
+.portfolio-item .mask { background: var(--navy); }
+.portfolio-item .plus-icon { color: var(--accent-light); }
+
+/* Testimonios y contacto */
+.testimonial-item .symbol { color: var(--accent); }
+.testimonial-item { border-left: 3px solid var(--accent-light); }
+.contact-info i { color: var(--accent); }
+.contact-info a { color: var(--accent); }
+
+/* Ir arriba / preloader */
+#return-to-top { background: var(--accent); }
+#preloader .spinner .dot1, #preloader .spinner .dot2 { background: var(--accent-light) !important; }
+
+/* Cifras con "+" y tarjetas de servicios de igual altura */
+#facts h2 { color: #fff !important; font-size: 40px; margin: 0; }
+#services .row > [class*="col-"] { display: flex; flex-direction: column; }
+#services .service-item { flex: 1; }
+
+/* Enlaces de verificación */
+.timeline .entry .body a { color: var(--accent); font-weight: 600; }
+.timeline .entry .body a:hover { color: var(--navy); }
+#facts h2 .count { font-size: inherit; font-weight: inherit; color: inherit; }
